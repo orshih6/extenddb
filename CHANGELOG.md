@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.4.0](https://github.com/ExtendDB/extenddb/compare/v1.3.0...v1.4.0) (2026-12-20)
+
+
+### Bug fixes
+
+* answer DynamoDB's GSI status and refusal text for a CREATING table ([#2552](https://github.com/ExtendDB/extenddb/issues/2552)) ([c4acc1a](https://github.com/ExtendDB/extenddb/commit/c4acc1a6bd1e25c3359ea243de6d8a8eca35475d))
+* **engine:** answer batches with an empty write request as DynamoDB does ([#2588](https://github.com/ExtendDB/extenddb/issues/2588)) ([249ec01](https://github.com/ExtendDB/extenddb/commit/249ec0123d3be8e49f08c8790f932cb558834d2e))
+* **engine:** charge a batch UPDATE refused for a number overflow ([#2560](https://github.com/ExtendDB/extenddb/issues/2560)) ([f038b36](https://github.com/ExtendDB/extenddb/commit/f038b36a7d7a38782ef99951a3ac034093d60b4b))
+* **engine:** check the Expected count ahead of the ConditionalOperator value set ([#2559](https://github.com/ExtendDB/extenddb/issues/2559)) ([a89dcd7](https://github.com/ExtendDB/extenddb/commit/a89dcd75eeb066163828495795f6266c2659ebb0))
+* **engine:** count vector indexes in the GSI limit and apply it to UpdateTable ([#2567](https://github.com/ExtendDB/extenddb/issues/2567)) ([06ef7d1](https://github.com/ExtendDB/extenddb/commit/06ef7d1b6ed3f4d1b344e1173c3dac7adeb2db24))
+* **engine:** refuse the TableClass and SSESpecification DynamoDB refuses ([#1114](https://github.com/ExtendDB/extenddb/issues/1114)) ([7c10db4](https://github.com/ExtendDB/extenddb/commit/7c10db40cf6854e065930264606a3546db518d14))
+* **mongodb:** read the catalog at majority in restore and DeleteBackup ([#2625](https://github.com/ExtendDB/extenddb/issues/2625)) ([9ecc342](https://github.com/ExtendDB/extenddb/commit/9ecc342255e1a6bcda9ac162b8840add88f2b3ae))
+* **server:** count the write units of a write whose condition fails ([#2556](https://github.com/ExtendDB/extenddb/issues/2556)) ([05fd6b4](https://github.com/ExtendDB/extenddb/commit/05fd6b424b238b840068a2dacc3e418186fbaa2d))
+* **storage-mongodb:** end the warm throughput window when the table is ACTIVE ([#2617](https://github.com/ExtendDB/extenddb/issues/2617)) ([8d03b87](https://github.com/ExtendDB/extenddb/commit/8d03b879257dcdfb8dca514de02f4ea533c29145))
+* **storage-mongodb:** sweep expired items when the TTL worker starts ([#2644](https://github.com/ExtendDB/extenddb/issues/2644)) ([bb559c0](https://github.com/ExtendDB/extenddb/commit/bb559c00cf8bf6a0133a40531dabf3b2d14ec035))
+
 ## [1.3.0](https://github.com/ExtendDB/extenddb/compare/v1.2.0...v1.3.0) (2026-12-20)
 
 
